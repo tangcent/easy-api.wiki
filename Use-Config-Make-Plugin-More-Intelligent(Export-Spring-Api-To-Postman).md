@@ -3,8 +3,8 @@
 
 # How to set rules?
 
-- \# indicates read from annotation
-- @ indicates read from comment tag
+- \# indicates read from comment tag
+- @ indicates read from annotation
    - @xxx means getting the value from the XXX annotation of a method or field
    - The @xxx#yyy representation gets the value from the yyy attribute of the XXX annotation of a method or field
 
