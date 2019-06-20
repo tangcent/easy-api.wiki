@@ -25,6 +25,8 @@ doc.method | method | the additional doc for method |
      * it.doc():String
      * it.doc("tag"):String?
      * it.doc("tag","subTag"):String?
+     * it.hasDoc("tag"):Boolean
+
 - additional
    - if it is class
      * it.methods():method[]
@@ -37,19 +39,19 @@ doc.method | method | the additional doc for method |
      * it.isArray():Boolean
 
   - if it is method
-     * it.return:class
-     * it.isVarArgs:Boolean
-     * it.args:arg[]
-     * it.argTypes:class[]
-     * it.argCnt:int
-     * it.containingClass:class
+     * it.returnType():class
+     * it.isVarArgs():Boolean
+     * it.args():arg[]
+     * it.argTypes():class[]
+     * it.argCnt():int
+     * it.containingClass():class
 
   - if it is field
-     * it.type:class
-     * it.containingClass:class
-     * it.jsonName:String
+     * it.type():class
+     * it.containingClass():class
+     * it.jsonName():String
 
   - if it is arg
-     * it.name:String
-     * it.type:class
-     * it.isVarArgs:Boolean
+     * it.name():String
+     * it.type():class
+     * it.isVarArgs():Boolean
