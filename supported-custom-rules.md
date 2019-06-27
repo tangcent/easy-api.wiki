@@ -1,13 +1,15 @@
 # supported rules
-rule key | context | desc
-:-: | :-: | :-: 
-module | class | how to group api |
-ignore | class/method| ignore api in class |
-json.rule.field.name | field| the property name for field |
-json.rule.field.ignore | field | ignore field |
-json.rule.convert | - | the property type for field |
-doc.field | field | the additional doc for field |
-doc.method | method | the additional doc for method |
+rule key | context | version | desc
+:-: | :-: | :-: | :-: 
+module | class | v0.7.2+ | how to group api |
+ignore | class/method | v0.7.2+ | ignore api in class |
+json.rule.field.name | field | v0.7.2+ | the property name for field |
+json.rule.field.ignore | field | v0.7.2+ | ignore field |
+json.rule.convert | - | v0.7.2+ | the property type for field |
+doc.field | field | v0.7.2+ | the additional doc for field |
+doc.method | method | v0.7.2+ | the additional doc for method |
+param.required | arg | v0.7.3+ | the param is required(must not be null) |
+field.required | field | v0.7.3+ | the field is required(must not be null) |
 
 # simple rule
 - \# indicates read from comment tag
