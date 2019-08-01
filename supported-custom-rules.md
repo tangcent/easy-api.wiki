@@ -17,7 +17,14 @@ field.required | field | v0.7.3+ | the field is required(must not be null) |
    - @xxx means getting the value from the XXX annotation of a method or field
    - The @xxx#yyy representation gets the value from the yyy attribute of the XXX annotation of a method or field
 
-# js rule
+# script rule
+
+## groovy rule(recommend):
+`groovy:script`
+
+## js rule:
+`js:script`
+
 - support context:it
 - support method in it:
      * it.name():String
