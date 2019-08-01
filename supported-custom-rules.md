@@ -19,12 +19,14 @@ field.required | field | v0.7.3+ | the field is required(must not be null) |
 
 # script rule
 
-## groovy rule(recommend):
+## Supported script types
+1. groovy rule(recommend):
 `groovy:script`
-
-## js rule:
+2. js rule:
 `js:script`
 
+- Since JDK11 may be missing, it is recommended to use groovy as the first choice.
+## Supported methods
 - support context:it
 - support method in it:
      * it.name():String
